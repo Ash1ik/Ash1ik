@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ashik Iqbal</h1>
-<h3 align="center">Android Developer • Kotlin Enthusiast • Problem Solver</h3>
+<h3 align="center">Android Developer • Kotlin Multiplatform • Spring Boot</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ash1ik&label=Profile%20views&color=0e75b6&style=flat" alt="ash1ik" /> </p>
 
 - 🔭 I’m currently working at [SMAC IT Limited](https://smac-it.com/) as a Junior Software Engineer (Android Developer)
 
-- 🌱 I’m currently learning **Kotlin Multiplatform and Compose Multiplatform**
+- 🛠️ I build **Android and iOS apps with Kotlin Multiplatform** and **REST APIs with Spring Boot**
 
 - 🌐 Check out my **[Portfolio Website](https://ashikiqbal.com/)**
 
@@ -17,9 +17,15 @@
 
 - ⚡ Fun fact **I firmly believe that craving is the key to success - staying hungry for knowledge drives innovation!**
 
+## Featured projects
+
+- **SMACian** ([App Store](https://apps.apple.com/us/app/smacian/id6835818509) · [Google Play](https://play.google.com/store/apps/details?id=com.smac_bd.smacian)) — Internal social app for SMAC. I built the mobile app and Spring Boot backend and handled deployment and store releases.
+- **[Uplift NLS](https://apps.apple.com/us/app/uplift-nls/id6761355555)** — Kotlin Multiplatform HR app for Navian Life Science, with location-based attendance and leave management.
+- **[MinarOS](https://github.com/Ash1ik/MinarOS-Android-TV-Kiosk-Display)** — Android TV prayer-time display for mosques, with offline caching, TV remote navigation, and real deployment footage in the repo.
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://ash1ik.github.io/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" alt="website" height="30" /></a>
+<a href="https://ashikiqbal.com/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" alt="website" height="30" /></a>
 <a href="https://www.linkedin.com/in/ashi1k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashi1kiqbal" height="30" width="40" /></a>
 <a href="https://wa.me/8801571291568" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="whatsapp" height="30" width="40" /></a>
 <a href="https://fb.com/ashi1k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ashi1k" height="30" width="40" /></a>
